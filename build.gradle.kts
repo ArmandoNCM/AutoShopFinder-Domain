@@ -6,7 +6,7 @@ plugins {
 kotlin {
 
     android {
-        namespace = "com.example.domain"
+        namespace = "com.improcar.autoshopfinder.domain"
         compileSdk {
             version = release(37)
         }
