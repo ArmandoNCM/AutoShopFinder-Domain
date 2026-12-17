@@ -2,8 +2,12 @@ package com.improcar.autoshopfinder.domain.repository
 
 import com.improcar.autoshopfinder.domain.model.VehicleDomainModel
 import com.improcar.autoshopfinder.domain.model.VehicleType
+import kotlinx.coroutines.flow.Flow
 
 interface VehicleGarageRepository {
+
+    /** Emits after a vehicle is successfully created, updated, or deleted. */
+    val vehicleChanges: Flow<Unit>
 
     suspend fun listVehicles(): Result<List<VehicleDomainModel>>
 
